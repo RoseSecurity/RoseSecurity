@@ -23,6 +23,7 @@ src="https://img.shields.io/badge/Development_Blog-1d1d1d.svg?style=for-the-badg
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=30&duration=6000&pause=1000&color=F7F7F7&width=435&lines=Development+Blog%3A)](https://git.io/typing-svg)
 
 <!-- BLOG-POST-LIST:START -->
+- [Hiding in Plain Sight: A Supply Chain Attack on HashiCorp](https://rosesecurity.dev/2026/12/07/hiding-in-plain-sight.html)
 - [Why We Do What We Do](https://rosesecurity.dev/2026/10/09/why-we-do-what-we-do.html)
 - [AWS Backups for Everyone](https://rosesecurity.dev/2026/08/21/aws-backups-for-everyone.html)
 - [Implementing OPA with Terraform the Easy Way](https://rosesecurity.dev/2026/08/12/terraform-opa-the-easy-way.html)
@@ -32,5 +33,4 @@ src="https://img.shields.io/badge/Development_Blog-1d1d1d.svg?style=for-the-badg
 - [Building an AWS Image Factory with Packer and Terratest](https://rosesecurity.dev/2026/05/20/building-an-image-factory.html)
 - [Welcome to Transitive Dependency Hell](https://rosesecurity.dev/2026/03/31/welcome-to-transitive-dependency-hell.html)
 - [SHA Pinning Is Not Enough](https://rosesecurity.dev/2026/03/24/sha-pinning-is-not-enough.html)
-- [How a Typosquatted Domain and a Fake Version Tag Turned Trivy Into a Credential Stealer](https://rosesecurity.dev/2026/03/20/typosquatting-trivy.html)
 <!-- BLOG-POST-LIST:END -->
